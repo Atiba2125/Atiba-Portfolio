@@ -10,7 +10,7 @@ function Card({ s, i, total, progress }) {
   const scale = useTransform(progress, [i / total, 1], [1, 1 - (total - 1 - i) * 0.045])
   return (
     <div className="sc-wrap" style={{ '--i': i }}>
-      <motion.article className={`scard t${i}`} style={{ scale }}>
+      <motion.article className={`scard t${i % 4}`} style={{ scale }}>
         <div className="scard-top">
           <span className="scard-num">0{i + 1}</span>
           <span className="scard-ico" aria-hidden="true">{s.icon}</span>

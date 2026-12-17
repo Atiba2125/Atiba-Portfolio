@@ -54,6 +54,7 @@ export const services = [
   { title: 'Backend & Database Design', desc: 'Secure REST APIs, MVC architecture and relational databases in MySQL and SQL Server.', icon: '🗄️', chips: ['REST APIs', 'MySQL', 'SQL Server'], points: ['RESTful APIs with secure authentication', 'MVC architecture and structured data models', 'MySQL, SQL Server and MongoDB'] },
   { title: 'Frontend & Responsive UI', desc: 'Clean, animated and responsive interfaces with HTML, CSS, JavaScript and React.', icon: '✨', chips: ['React', 'CSS3', 'Responsive'], points: ['Responsive layouts for every screen size', 'Smooth CSS and JavaScript animations', 'React and vanilla JavaScript'] },
   { title: 'UI/UX & Branding', desc: 'Interface design, logos and Canva graphics that give a product a clear identity.', icon: '🎨', chips: ['UI/UX', 'Logos', 'Canva'], points: ['Interface design and page layouts', 'Logos and brand graphics', 'Canva posts and visuals'] },
+  { title: 'Sales & Client Acquisition', desc: 'Targeted outreach, lead qualification and persuasive client communication that turn prospects into customers.', icon: '📈', chips: ['Sales', 'Outreach', 'Client Relations'], points: ['Lead generation and prospect qualification', 'Consultative pitching and deal closing', 'Follow-ups and client relationship management'] },
 ]
 
 export const stack = [
@@ -66,6 +67,8 @@ export const stack = [
 export const marquee = ['Full Stack', 'Laravel', 'ASP.NET', 'React', 'Node.js', 'MySQL', 'MongoDB', 'SQL Server']
 
 export const experience = [
+  { company: 'Hexagon Stack', role: 'Sales Executive', date: '1 Month', note: 'Recently resigned' },
+  { company: 'MA MarketX Agency', role: 'Sales Executive', date: '4 Months', note: 'Previous role' },
   { company: 'DevelopersHub Corporation', role: 'Back End Developer Intern', date: 'Feb 2026 — Mar 2026', note: 'Karachi, Sindh · Remote' },
   { company: 'Your team, maybe?', role: 'Open to full stack opportunities', date: 'Available now', note: 'Let’s build something' },
 ]
