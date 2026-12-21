@@ -9,7 +9,7 @@ export default function Experience() {
       <div className="wrap">
         <div className="exp-head">
           <SlashTitle>EXPERIENCE</SlashTitle>
-          <Reveal as="span" className="exp-note" delay={0.2} y={16}>8+ projects built</Reveal>
+          <Reveal as="span" className="exp-note" delay={0.2} y={16}>10+ projects built</Reveal>
         </div>
 
         <div className="exp-rows">
